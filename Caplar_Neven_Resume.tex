@@ -17,9 +17,9 @@
 }
 
 \geometry{
-  body={6.9in, 9.8in},
+  body={6.9in, 9.9in},
   left=0.7in,
-  top=0.6in
+  top=0.55in
 }
 
 \setlength\parindent{0em}
@@ -54,22 +54,26 @@
 % =====================
 \section*{Professional Summary}
 
-Scientific data systems lead with 9+ years of experience building data platforms for large
-astronomical surveys. Lead the open-source HATS/LSDB format and toolkit for cross-matching and
-analyzing billion-row catalogs, used for data from Rubin Observatory and other large surveys.
-Co-PI on a U.S. Department of Energy (DOE) Genesis Mission project building a multimodal data service for AI model training.
+Data systems lead with 9+ years of experience building data platforms for large scientific datasets.
+Lead HATS/LSDB, an open-source Parquet data format and Dask query engine for billion-row tables,
+used by NASA and Hugging Face. Co-PI on a U.S. Department of Energy (DOE) Genesis Mission
+project building a multimodal data service for AI model training.
 
 % =====================
 \section*{Experience}
 
 \textbf{University of Washington / LINCC Frameworks} \hfill \textit{2022 -- Present} \\
-\textit{Research Scientist/Engineer}
+\textit{Research Scientist/Engineer; tech lead and project owner, HATS/LSDB}
 
 \begin{itemize}
-  \item Scientific lead and project owner of HATS/LSDB: a survey-agnostic, Parquet-based format and
-        Python toolkit for scalable analysis and cross-matching of billion-object catalogs.
-  \item Own the technical roadmap and guide architecture for distributed (Dask) catalog analysis;
-        extending the platform to upcoming surveys (Roman, Euclid, Gaia DR4, Schmidt Observatory System).
+  \item Lead HATS/LSDB: an open Parquet-based data format and Dask query engine for cross-matching
+        and analyzing billion-row datasets.
+  \item HATS is used to publish 100+ datasets from 20+ sky surveys, including NASA's official Euclid DR1
+        release (IPAC/IRSA) and the Multimodal Universe on Hugging Face (73~TB, $\sim$750k downloads).
+  \item Own the technical roadmap and architecture of the open-source stack:
+        30 contributors, 59 releases, 36 dependent open-source projects, $\sim$10k monthly downloads.
+  \item Build LLM-agent workflows that import and independently verify new datasets; used to publish
+        Gaia DR4 and the first Roman Space Telescope catalogs.
   \item Co-PI, DOE Genesis Mission award (with Carnegie Mellon University and SLAC): unified multimodal
         data service (catalogs, images, spectra) and streaming data loaders for AI model training.
   \item Lead a team of 9 software engineers and scientists (UW, CMU); coordinate development
@@ -80,18 +84,16 @@ Co-PI on a U.S. Department of Energy (DOE) Genesis Mission project building a mu
 \textit{Project Scientist}
 
 \begin{itemize}
-  \item Contributed to commissioning and validation of time-domain pipelines,
-        including difference imaging and large-scale light-curve construction.
-  \item Defined scientific requirements and validation strategies for pipelines
-        processing nightly multi-terabyte data volumes; co-author of the Data Preview 1 paper.
+  \item Defined requirements and validation for nightly pipelines processing multiple terabytes of
+        data per night (image differencing, time series); co-author of the Data Preview 1 paper.
 \end{itemize}
 
 \textbf{Princeton University} \hfill \textit{2017 -- 2022} \\
 \textit{Associate Professional Specialist}
 
 \begin{itemize}
-  \item Built the 2D point-spread-function model for the Prime Focus Spectrograph (Subaru Telescope)
-        data reduction pipeline, combining physical modeling and machine-learning methods.
+  \item Built a combined physics and machine-learning model of the optics of the Prime Focus
+        Spectrograph (Subaru Telescope), used in production in its data reduction pipeline.
 \end{itemize}
 
 % =====================
@@ -104,16 +106,16 @@ Co-PI on a U.S. Department of Energy (DOE) Genesis Mission project building a mu
 \section*{Research}
 
 \begin{itemize}
-  \item 26 peer-reviewed publications (7 first-author) plus 2 submitted; $\sim$2{,}020 citations
+  \item 26 peer-reviewed publications (7 first-author) plus 2 submitted; $\sim$2{,}020 citations, h-index 19
   \item First author of the LSDB paper (ADASS 2024): large-scale catalog cross-matching and analytics
-  \item Ph.D. thesis on AGN population evolution; variability study of 28{,}000 AGN (2.4M measurements)
+  \item Areas: time-domain astrophysics, statistics of noisy and biased data, ML analysis of citation bias
 \end{itemize}
 
 % =====================
 \section*{Skills}
 
 \textbf{Leadership:} project leadership, roadmap ownership, cross-institutional coordination, grant writing \\
-\textbf{Data \& Software:} Python, Dask, Parquet/PyArrow, pandas, JAX, HPC (SLURM), cloud storage \\
-\textbf{Domains:} large catalogs, time-domain surveys, data validation, data for AI/ML
+\textbf{Data \& Software:} Python, Dask, Parquet/PyArrow, pandas, HPC (SLURM), cloud storage \\
+\textbf{ML \& AI:} JAX, machine learning, LLM agent workflows and their verification
 
 \end{document}
